@@ -35,3 +35,16 @@ Most tools available that serve the functionality of this program are either
 - very expensive with a monthly subscription
 - Are riddled with ads that diminish the purpose of the program
 - Not cross platform and accessible to all
+
+## Planned UI Design
+###### Main Home Page
+![Home Page UI](https://i.imgur.com/S8QDWA2.png)
+
+###### Add new button popup
+![Add new button](https://i.imgur.com/l9wtnsV.png)
+
+###### Edit Mode on Home Page
+![Edit Mode Home](https://i.imgur.com/O4dsfT9.png)
+
+###### Edit button popup
+![Edit Button Popup](https://i.imgur.com/YbgdjWo.png)

@@ -2,7 +2,7 @@ Welcome to the ITS wiki!
 
 # ITS (IMAGE TO SPEECH)
 ITS is a tool which allows the verbally impaired to communicate to others rapidly by selecting images to produce sounds. 
-
+## Overview
 ##### ITS aims to be
 - open source and free of cost to all
 - Free of ads or paywalls that restrict functionality

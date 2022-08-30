@@ -16,6 +16,19 @@ ITS is a tool which allows the verbally impaired to communicate to others rapidl
 - Schools
 - Professional health settings
 
+#### Planned Features
+1. Create custom buttons that play a sound when pressed. 
+2. Android, IOS, and Desktop/Web support. 
+3. Use custom sound files. 
+4. Record your voice for buttons
+5. Automatic text to speech for buttons. 
+6. Custom images and icons for the buttons can be selected from a list of common ones. 
+7. Custom images and be uploaded for the buttons as PNG or JPG
+8. Edit existing buttons
+9. Child friendly and parent friendly UI design.
+10. No Ads
+11. Completely free and open source license.
+
 #### Why?
 
 Most tools available that serve the functionality of this program are either 
